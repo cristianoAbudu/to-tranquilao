@@ -1,0 +1,341 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.mobile-container {
+    width: 100%;
+    max-width: 500px;
+    min-height: 100vh;
+    background: white;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Status Bar */
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.status-icons {
+    display: flex;
+    gap: 5px;
+}
+
+/* Header */
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px 30px;
+}
+
+.app-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Balance Card */
+.balance-card {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px 30px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 16px;
+}
+
+.balance-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.balance-amount {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.balance-growth {
+    font-size: 13px;
+    color: #999;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-action {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-action:hover {
+    transform: translateY(-2px);
+}
+
+.btn-receita {
+    background: #000;
+    color: white;
+}
+
+.btn-despesa {
+    background: #000;
+    color: white;
+}
+
+/* Chart Card */
+.chart-card {
+    margin: 0 20px 30px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 16px;
+}
+
+.chart-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    height: 250px;
+    position: relative;
+}
+
+/* Sign In Page */
+.signin-container {
+    padding: 60px 30px 30px;
+    min-height: calc(100vh - 100px);
+}
+
+.signin-logo {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 80px;
+}
+
+.signin-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.signin-subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.email-input {
+    padding: 16px;
+    font-size: 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.email-input:focus {
+    outline: none;
+    border-color: #000;
+    box-shadow: 0 0 0 3px rgba(0,0,0,0.05);
+}
+
+.btn-continue {
+    width: 100%;
+    padding: 16px;
+    background: #000;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.btn-continue:hover {
+    background: #333;
+}
+
+.divider {
+    text-align: center;
+    color: #999;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.btn-social {
+    width: 100%;
+    padding: 16px;
+    background: #f5f5f5;
+    color: #000;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-social:hover {
+    background: #e5e5e5;
+}
+
+.social-icon {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.terms-text {
+    font-size: 12px;
+    color: #999;
+    text-align: center;
+    margin-top: 30px;
+    line-height: 1.6;
+}
+
+.terms-text a {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Add Form Pages */
+.add-form-container {
+    padding: 20px 30px;
+}
+
+.form-divider {
+    height: 1px;
+    background: #e5e5e5;
+    margin-bottom: 40px;
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+.form-label {
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.amount-input {
+    padding: 16px;
+    font-size: 24px;
+    font-weight: 600;
+    border: none;
+    border-bottom: 2px solid #e5e5e5;
+    border-radius: 0;
+    width: 100%;
+}
+
+.amount-input:focus {
+    outline: none;
+    border-bottom-color: #000;
+    box-shadow: none;
+}
+
+.category-selector {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+    cursor: pointer;
+}
+
+.category-label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #007AFF;
+}
+
+.category-expense .category-label {
+    color: #FF3B30;
+}
+
+.category-icon {
+    font-size: 20px;
+    color: #007AFF;
+}
+
+.category-expense .category-icon {
+    color: #FF3B30;
+}
+
+.btn-add {
+    width: 100%;
+    padding: 16px;
+    background: #f5f5f5;
+    color: #000;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background: #e5e5e5;
+}
+
+/* Bottom Bar */
+.bottom-bar {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 5px;
+    background: #000;
+    border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .mobile-container {
+        max-width: 100%;
+    }
+}
